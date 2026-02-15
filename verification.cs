@@ -9,5 +9,7 @@ public partial class PaymentForm {
             Console.WriteLine("amount: "+ amount + "\nDebit card payments below 150 are not accepted");
         else if (type == PaymentType.creditCard && amount < 150)
             Console.WriteLine("amount: "+ amount + "\nCredit card payments below 150 are not accepted");
+        else 
+            Console.WriteLine("All Good! Please proceed");
     }
 }
